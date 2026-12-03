@@ -18,6 +18,7 @@
 - [DIYODE](https://diyodemag.com/issues) - DIYODE 期刊存档（付费）
 - [硬禾学堂](https://class.eetree.cn/) - 中国电子和嵌入式系统学习平台
 - [达尔闻说](https://www.darwinlearns.com/) - 中国电子学习平台，提供教程和课程
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - 英中双语的机器人硬件、组件和软件项目索引
 - [freeCodeCamp](https://www.freecodecamp.org/) - 免费的在线编程训练营，提供数千个编程教程
 
 ## 购买与销售
