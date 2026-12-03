@@ -18,6 +18,7 @@ A curated list of awesome [Maker](https://en.wikipedia.org/wiki/Maker_culture) R
 - [DIYODE](https://diyodemag.com/issues) - archive of DIYODE issues (paid)
 - [硬禾学堂](https://class.eetree.cn/) - Chinese electronics and embedded systems learning platform
 - [达尔闻说](https://www.darwinlearns.com/) - Chinese electronics learning platform with tutorials and courses
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - Bilingual reference for robotics hardware, components, and software projects
 - [freeCodeCamp](https://www.freecodecamp.org/) - Free online coding bootcamp with thousands of programming tutorials
 
 ## Buying & Selling
